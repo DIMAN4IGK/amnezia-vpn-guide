@@ -1,6 +1,7 @@
 #Instructions on how to get a free VPN for PC | Инструкция: как получить бесплатный VPN для ПК
 
 Первым делом нам нужно скачать оффициальное приложение от AmneziaVPN, ссылка на их репозиторий - [AmneziaVPN](https://github.com/amnezia-vpn/amnezia-client)
+
 Там нужно будет пролистать вниз, и найти кнопку скачать, Если сайт Amnezia заблокирован в вашем регионе, вы можете воспользоваться ссылкой на зеркало.
 
 Далее мы переходим на github, а точнее на [codespaces](https://github.com/codespaces) и переходим во вкладку Blank
