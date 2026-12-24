@@ -3,9 +3,8 @@
 Первым делом нам нужно скачать оффициальное приложение от AmneziaVPN, ссылка на их репозиторий - [AmneziaVPN](https://github.com/amnezia-vpn/amnezia-client)
 Там нужно будет пролистать вниз, и найти кнопку скачать, Если сайт Amnezia заблокирован в вашем регионе, вы можете воспользоваться ссылкой на зеркало.
 
-Далее мы переходим на github, а точнее на [codespaces](https://github.com/codespaces)
+Далее мы переходим на github, а точнее на [codespaces](https://github.com/codespaces) и переходим во вкладку Blank
 
-И переходим во вкладку Blank
 Далее у нас открывается интерфейс, как в Visual Studio Code, ждём пока всё загрузится, и когда появится терминал внизу, вставляем эту команду
 
 # curl -sSL https://raw.githubusercontent.com/ImMALWARE/bash-warp-generator/main/warp_generator.sh | bash
@@ -15,6 +14,7 @@
 Нажимаем на него ПКМ, и скачивание, всё вы почти у цели.
 
 Далее переходим в AmneziaVPN
+
 Нажимает  + снизу, листаем чуть вниз и выбираем Файл с настройками подключения и указываем наш файл warp.conf
 
 Поздравляю! Теперь у вас есть vpn.
